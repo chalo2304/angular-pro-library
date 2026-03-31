@@ -1,0 +1,23 @@
+{
+  "name": "apx-side-menu",
+  "version": "0.0.1",
+  "repository": {
+    "type":"git",
+    "url":"https://github.com/DevTalles-corp/apx-workspace"
+  },
+  "keywords": ["thalo", "apx","dot-not-use"],
+  "license": "MIT",
+  "author": "Gonzalo Murgueytio",
+  "bugs": {
+    "url": "https://github.com/DevTalles-corp/apx-workspace/issues"
+  },
+  "homepage": "https://thalo.com",
+  "peerDependencies": {
+    "@angular/common": "^21.2.0",
+    "@angular/core": "^21.2.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}

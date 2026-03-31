@@ -3,6 +3,9 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "paths": {
+      "apx-side-menu": ["./dist/apx-side-menu"]
+    },
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
@@ -21,5 +24,19 @@
     "strictInputAccessModifiers": true,
     "strictTemplates": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/apx-side-menu/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/apx-side-menu/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/apx-testbed-app/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/apx-testbed-app/tsconfig.spec.json"
+    }
+  ]
 }
